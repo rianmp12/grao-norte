@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grão Norte — Café de origem única, torrado para você</title>
+  <meta name="description" content="Assinatura de café especial de origem única, torrado sob encomenda e entregue em todo o Brasil.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="logo">Grão Norte</a>
+      <nav class="nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#planos">Planos</a>
+        <a href="#entrega">Entrega</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="#planos" class="btn btn-ghost">Assinar</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="topo">
+      <div class="container hero-inner">
+        <p class="eyebrow">Torra sob encomenda · Origem única</p>
+        <h1>Café que ainda lembra da fazenda de onde veio.</h1>
+        <p class="hero-lede">
+          Selecionamos lotes de pequenos produtores do Norte do Brasil e torramos
+          seu café na semana do envio — nunca antes. Assine e receba grãos frescos,
+          no ponto de torra que você escolher.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="cta-saiba-mais">Saiba mais</button>
+          <a href="#planos" class="btn btn-outline">Ver planos</a>
+        </div>
+      </div>
+
+      <div class="roast-line" aria-hidden="true">
+        <div class="roast-stop" style="--stop-color:#8BAF9B"><span>Verde</span></div>
+        <div class="roast-stop" style="--stop-color:#C7A15E"><span>Canela</span></div>
+        <div class="roast-stop" style="--stop-color:#B87B3B"><span>Cidade</span></div>
+        <div class="roast-stop" style="--stop-color:#8A4E2A"><span>Cidade+</span></div>
+        <div class="roast-stop" style="--stop-color:#4A2A18"><span>Escura</span></div>
+      </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <div class="container sobre-inner">
+        <div class="sobre-texto">
+          <h2>Da lavoura ao pó, em uma semana.</h2>
+          <p>
+            Trabalhamos direto com cooperativas de pequenos produtores no Pará e
+            no Amazonas. Cada saca é rastreável até a fazenda, e cada torra é
+            feita sob demanda — o que chega na sua casa foi torrado há no
+            máximo 5 dias.
+          </p>
+          <ul class="lista-check">
+            <li>Rastreabilidade até o produtor</li>
+            <li>Torra sob encomenda, sempre fresca</li>
+            <li>Escolha o ponto de torra na assinatura</li>
+          </ul>
+        </div>
+        <div class="sobre-numeros">
+          <div class="numero">
+            <span class="numero-valor">5</span>
+            <span class="numero-label">dias entre torra e entrega</span>
+          </div>
+          <div class="numero">
+            <span class="numero-valor">12</span>
+            <span class="numero-label">famílias produtoras parceiras</span>
+          </div>
+          <div class="numero">
+            <span class="numero-valor">100%</span>
+            <span class="numero-label">arábica de origem única</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="planos" id="planos">
+      <div class="container">
+        <h2 class="section-title">Escolha sua assinatura</h2>
+        <p class="section-lede">Pause, troque o ponto de torra ou cancele quando quiser.</p>
+
+        <div class="planos-grid">
+          <article class="plano-card">
+            <h3>Descoberta</h3>
+            <p class="plano-preco"><span class="moeda">R$</span>39<span class="periodo">/mês</span></p>
+            <p class="plano-desc">250g mensais · um único lote em destaque</p>
+            <button class="btn btn-outline btn-plano">Assinar Descoberta</button>
+          </article>
+
+          <article class="plano-card plano-destaque">
+            <p class="plano-tag">Mais popular</p>
+            <h3>Origem</h3>
+            <p class="plano-preco"><span class="moeda">R$</span>69<span class="periodo">/mês</span></p>
+            <p class="plano-desc">500g mensais · lote rotativo + ficha do produtor</p>
+            <button class="btn btn-primary btn-plano">Assinar Origem</button>
+          </article>
+
+          <article class="plano-card">
+            <h3>Torrador</h3>
+            <p class="plano-preco"><span class="moeda">R$</span>119<span class="periodo">/mês</span></p>
+            <p class="plano-desc">1kg mensal · grãos crus opcionais para quem torra em casa</p>
+            <button class="btn btn-outline btn-plano">Assinar Torrador</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENTREGA (ViaCEP) -->
+    <section class="entrega" id="entrega">
+      <div class="container entrega-inner">
+        <div class="entrega-texto">
+          <h2>Consulte sua entrega</h2>
+          <p>Digite seu CEP para ver a cidade e o estado de entrega e o prazo estimado.</p>
+
+          <form id="form-cep" class="form-cep" novalidate>
+            <label for="cep">CEP</label>
+            <div class="form-cep-row">
+              <input
+                type="text"
+                id="cep"
+                name="cep"
+                placeholder="00000-000"
+                inputmode="numeric"
+                maxlength="9"
+                required>
+              <button type="submit" class="btn btn-primary">Consultar</button>
+            </div>
+            <p id="cep-erro" class="cep-erro" role="alert" hidden></p>
+          </form>
+
+          <div id="cep-resultado" class="cep-resultado" hidden>
+            <p class="cep-linha"><strong id="res-logradouro"></strong></p>
+            <p class="cep-linha" id="res-bairro"></p>
+            <p class="cep-linha"><span id="res-cidade"></span> · <span id="res-uf"></span></p>
+            <p class="cep-prazo" id="res-prazo"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contato" id="contato">
+      <div class="container contato-inner">
+        <div class="contato-texto">
+          <h2>Fale com a gente</h2>
+          <p>Dúvidas sobre assinatura, atacado ou parceria com produtores? Escreva pra nós.</p>
+        </div>
+
+        <form id="form-contato" class="form-contato" novalidate>
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" required autocomplete="name">
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+
+          <p id="contato-sucesso" class="contato-sucesso" role="status" hidden>
+            Mensagem enviada! Te respondemos em até 2 dias úteis.
+          </p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="ano"></span> Grão Norte. Todos os direitos reservados.</span>
+      <span>Feito com café, no Norte do Brasil.</span>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
